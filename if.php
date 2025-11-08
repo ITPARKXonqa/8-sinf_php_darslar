@@ -96,7 +96,7 @@ for($i = 1; $i <= 20; $i++){
 $x += $y; // $x = $x + $y
 echo "\n";
 
-$summa = 0;
+$summa = 1;
 for($i = 1; $i <= 20; $i++){
     echo "$i - aylanish";
     $summa += $i; 

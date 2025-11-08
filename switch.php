@@ -15,7 +15,7 @@ switch ($day){
         echo "Bugun dam olish kuni";
         break;
     default :
-        echo "Bunday hafta kuni mavjud emas";              
+        echo "Bunday  hafta kuni mavjud emas";              
 }
 switch($day){
     case "Dushanba":

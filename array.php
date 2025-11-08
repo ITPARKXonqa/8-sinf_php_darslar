@@ -96,4 +96,19 @@ echo "<br>";
 $sonlar = [5,4,5,82,11,5,41,2,15,41,2,21,7];
 array_splice($sonlar,2,2);
 print_r($sonlar);
+
+// Multidimensional Arrays
+$users = [
+    ["ism" => "Ali", "familiya" => "Ozodov","t_yili" => 1986],
+    ["ism" => "Odilbek", "familiya" => "Karimov","t_yili" => 1996],
+    ["ism" => "Bekzod", "familiya" => "Masharipov","t_yili" => 1998],
+];
+$son = [[3,6,5,[2,8,56]],6,4,8];
+print_r($users);
+echo $users[1]['ism']; 
+echo "\n";
+foreach ($users as $item){
+    echo $item['ism'].", ";
+}
+
 ?>
