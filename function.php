@@ -24,7 +24,8 @@ function salom(){
 }
 
 salom();
-
+$i = 14;
+$h = 12;
 function yosh($t_yil,$x_yil = 2024){
     echo "Sizning yoshingiz: ".$x_yil - $t_yil." da \n";
 }

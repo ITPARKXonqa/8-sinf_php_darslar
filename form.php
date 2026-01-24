@@ -1,9 +1,3 @@
-<?php 
-$sarlavha = "O‘zbekistonda yangi moliyaviy piramida avj oldi. Uni `organ` xodimlari targ‘ib qilmoqda";
-$matn = "O‘zbekistonda XCM nomi ostida navbatdagi moliyaviy piramida avj oldi. U boshqa shu kabi moliyaviy piramidalardan farqli ravishda mehnat jamoalari, hatto ichki ishlar tizimiga ham faol kirib boryapti: xodimlar bilib-bilmasdan XCM targ‘ibotiga, demak ko‘proq odam aldanishiga “hissa” qo‘shmoqda.
-XCM nima?
-O‘tgan bir yilda video ko‘rish orqali pul topishni targ‘ib qilgan HNK, Whats va Aif kabi moliyaviy piramidalar to‘riga ko‘plab o‘zbekistonliklar ilindi. Hatto ushbu loyihalarga bankdan kredit olib yoki yoki biror mulkini sotib pul tikish orqali bor-budidan ayrilganlar ham bo‘ldi. XCM shakl va uslub jihatdan ana shu moliyaviy piramidalarning “ukasi”: bunda ham aldov nuqtasi videolarga like bosish va izoh yozishga asoslangan.";
-?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -82,14 +76,12 @@ button:hover {
 <body>
     <div class="form-container">
     <h2>Yangi Post Yaratish</h2>
-    <form action="#" method="post">
+    <form action="data.php" method="POST">
       <label for="title">Sarlavha</label>
-      <input type="text" id="title" name="title" value="<?php echo $sarlavha ?>" placeholder="Post sarlavhasini kiriting" >
+      <input type="text" id="title" name="title" value="" placeholder="Post sarlavhasini kiriting" >
 
       <label for="content">Post matni</label>
-      <textarea id="content" name="content" rows="6" placeholder="Post matnini yozing..." >
-        <?php echo $matn ?>
-      </textarea>
+      <textarea id="content" name="content" rows="6" placeholder="Post matnini yozing..." ></textarea>
 
       <label for="image">Rasm yuklash (ixtiyoriy)</label>
       <input type="file" id="image" name="image" accept="image/*">

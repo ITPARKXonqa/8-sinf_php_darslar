@@ -1,14 +1,8 @@
 <?php
-// Birinchi dars
-# Birinchi dars
-/* Birinchi dars murakkab izoh */
+require 'oop/User.php';
+use oop\User;
 
+$user = new User();
+var_dump($user);
 
-$ism = "Alisher";
-// echo "Salom $ism";
-echo PHP_EOL;
-// echo 'Salom $ism';
-$matn = "Hello world!";
-echo strlen($matn);
-echo str_word_count("Hello world!");
 ?>
